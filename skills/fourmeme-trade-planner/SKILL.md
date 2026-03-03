@@ -11,7 +11,7 @@ license: MIT
 
 Fourmeme Trade Planner is an intent- and planning-focused skill that helps AI agents turn user goals into **structured trade plans** for meme tokens in the Fourmeme ecosystem.
 
-![ClawMeme Logo](C:/Users/yangx/.cursor/projects/d-code-js-fourskill/assets/c__Users_yangx_AppData_Roaming_Cursor_User_workspaceStorage_1fb735d1b8fd519b383f7e8c3fecc6e1_images_image-01e014c9-33ad-4e33-9f1f-ead57e7bbe98.png)
+
 
 It is designed to answer questions like:
 
