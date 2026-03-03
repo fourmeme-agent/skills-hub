@@ -11,6 +11,8 @@ license: MIT
 
 Fourmeme Trade Planner is an intent- and planning-focused skill that helps AI agents turn user goals into **structured trade plans** for meme tokens in the Fourmeme ecosystem.
 
+![ClawMeme Logo](C:/Users/yangx/.cursor/projects/d-code-js-fourskill/assets/c__Users_yangx_AppData_Roaming_Cursor_User_workspaceStorage_1fb735d1b8fd519b383f7e8c3fecc6e1_images_image-01e014c9-33ad-4e33-9f1f-ead57e7bbe98.png)
+
 It is designed to answer questions like:
 
 - “If I want to build or reduce a position in this Fourmeme meme coin, what are possible ways to structure the trade?”
@@ -63,8 +65,8 @@ The actual execution of trades should be handled by separate exchange / wallet /
 {
   "action": "plan_trade",
   "intent_type": "open | close | adjust",
-  "symbol": "MEME1",
-  "address": "0x9b06cb0a8d4da296bd4551a600be54dcb1a14444",
+  "symbol": "CLAWMEME",
+  "address": "<ClawMeme token contract address>",
   "chain": "BSC",
   "user_goal": {
     "side": "buy | sell",
@@ -90,8 +92,8 @@ Key ideas:
 
 ```json
 {
-  "symbol": "MEME1",
-  "address": "0x9b06cb0a8d4da296bd4551a600be54dcb1a14444",
+  "symbol": "CLAWMEME",
+  "address": "<ClawMeme token contract address>",
   "chain": "BSC",
   "generated_at": "2026-03-03T00:00:00Z",
   "intent": {
@@ -137,7 +139,7 @@ Upper-layer systems can:
 ### Example 1: Planning an initial entry
 
 **User**  
-“I’m thinking about putting around 1,000 USD into this Fourmeme meme coin. How could I structure that?”
+“I’m thinking about putting around 1,000 USD into ClawMeme. How could I structure that?”
 
 **Agent behavior**
 
@@ -151,7 +153,7 @@ Upper-layer systems can:
 ### Example 2: Planning a partial exit
 
 **User**  
-“I already hold some MEME1. I want to reduce risk but maybe not sell everything at once. What could that look like?”
+“I already hold some ClawMeme. I want to reduce risk but maybe not sell everything at once. What could that look like?”
 
 **Agent behavior**
 
