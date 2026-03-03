@@ -1,6 +1,6 @@
 ## Fourmeme Skills Suite
 
-This repository contains a set of AI skills designed around the **Fourmeme** meme-token ecosystem, following the format and conventions of the [Binance Skills Hub](https://github.com/binance/binance-skills-hub).
+This repository contains a set of AI skills designed around the **Fourmeme** meme-token ecosystem, following a structured `SKILL.md`-based format for each capability.
 
 Each skill lives in its own folder under `skills/` and exposes a `SKILL.md` file with:
 
@@ -60,7 +60,7 @@ Current Fourmeme-related skills:
 
 ### Adding a new skill
 
-To add another Fourmeme-related skill that is compatible with the [Binance Skills Hub](https://github.com/binance/binance-skills-hub) style:
+To add another Fourmeme-related skill that is compatible with the existing style in this repo:
 
 1. Create a new folder under `skills/` (for example, `skills/fourmeme-social-sentiment/`).  
 2. Add a `SKILL.md` file with:
